@@ -1,0 +1,1034 @@
+Type,Category,Ownership
+baghlah,ship,"egypt, turks, moors, timurids, mongols, damascus, azumi, cilicia, tuareg, india, japan, mali"
+caravel,ship,"portugal, spain, northern_european, papal_states, sicily, milan, venice, greek, eastern_european, genoa, naples, savoy"
+carrack,ship,"northern_european, southern_european, eastern_european, greek, genoa, naples, savoy"
+cog,ship,"england, hre, france, scotland, ireland, hungary, poland, portugal, spain, lithuania, teutonic_order, ismailites"
+dhow,ship,"middle_eastern, timurids, cilicia, japan"
+dragon boat,ship,"denmark, norway, japan"
+dromon,ship,"greek, japan"
+fire ship,ship,greek
+galleass,ship,venice
+galley,ship,"milan, papal_states, sicily, venice, jerusalem, antioch, genoa, naples, savoy"
+grande carrack,ship,"portugal, spain"
+gun holk,ship,"northern_european, poland, russia, novgorod, lithuania"
+holk,ship,"poland, russia, novgorod, england, france, hre, scotland, ireland, lithuania, teutonic_order"
+ladya,ship,"russia, novgorod"
+lanternas,ship,"hungary, greek, egypt, moors, turks, milan, papal_states, portugal, sicily, spain, damascus, azumi, timurids, mongols, cilicia, tuareg, mali"
+longboat,ship,"denmark, norway"
+war galley,ship,"hungary, egypt, moors, turks, southern_european, damascus, azumi, timurids, mongols, cilicia, tuareg, jerusalem, antioch, mali"
+pirate ship,ship,slave
+merc galley,ship,slave
+Mailed Knights,cavalry,"england, scotland, france, hre, spain, portugal, milan, venice, papal_states, sicily, slave"
+Feudal Knights,cavalry,"england, scotland, france, hre, denmark, norway, spain, portugal, milan, venice, papal_states, hungary, slave"
+Norman Knights,cavalry,"sicily, slave"
+English Knights,cavalry,"england, slave"
+Chivalric Knights,cavalry,"france, denmark, norway, spain, sicily, slave"
+Portuguese Knights,cavalry,portugal
+Imperial Knights,cavalry,"hre, slave"
+Noble Knights,cavalry,france
+Lancers,cavalry,france
+Gothic Knights,cavalry,hre
+Demi Lancers,cavalry,england
+Gendarmes,cavalry,"france, spain"
+Italian MAA,cavalry,"milan, venice, papal_states, slave"
+Broken Lances,cavalry,"milan, venice, papal_states, sicily"
+Famiglia Ducale,cavalry,milan
+Italian Cavalry Militia,cavalry,"milan, venice, papal_states, sicily"
+Druzhina,cavalry,"russia, novgorod"
+Tsars Guard,cavalry,"russia, novgorod"
+EE Cavalry Militia,cavalry,"russia, novgorod"
+Kataphractoi,cavalry,byzantium
+Byzantine Lancers,cavalry,"byzantium, slave"
+Latinkon,cavalry,byzantium
+E Chivalric Knights,cavalry,"hungary, slave"
+Royal Banderium,cavalry,hungary
+Polish Nobles,cavalry,"poland, slave"
+Polish Knights,cavalry,"poland, slave"
+Polish Guard,cavalry,poland
+Polish Retainers,cavalry,poland
+Conquistadores,cavalry,"spain, portugal"
+Huscarls,cavalry,"denmark, norway, slave"
+Armored Clergy,cavalry,"denmark, norway"
+NE Bodyguard,cavalry,"england, scotland, france, hre, denmark, norway, poland, hungary, ireland, wales, slave, jerusalem, antioch"
+SE Bodyguard,cavalry,"spain, portugal, milan, venice, papal_states, sicily"
+EE Bodyguard,cavalry,"russia, novgorod, lithuania, cilicia"
+Greek Bodyguard,cavalry,byzantium
+Merchant Cavalry Militia,cavalry,"england, scotland, ireland, france, hre, denmark, norway, spain, portugal, poland, hungary, milan, venice, papal_states, sicily, russia, novgorod, lithuania, cilicia, teutonic_order"
+Greek Militia Cavalry,cavalry,byzantium
+Mercenary Frankish Knights,cavalry,"cilicia, slave"
+Mercenary German Knights,cavalry,slave
+Mercenary Knights,cavalry,slave
+Condottieri,cavalry,"slave, sicily"
+Serbian Knights,cavalry,"slave, byzantium, hungary"
+Crusader Knights,cavalry,slave
+Mounted Sergeants,cavalry,"france, hre, milan, venice, papal_states, sicily, jerusalem, antioch"
+Border Horse,cavalry,"scotland, slave"
+Hobilars,cavalry,"england, slave"
+Reiters,cavalry,hre
+Stradiots,cavalry,venice
+Hussars,cavalry,"poland, hungary"
+Scouts,cavalry,denmark
+Albanian Cavalry,cavalry,slave
+Serbian Hussars,cavalry,"slave, eastern_european, southern_european, greek, northern_european"
+Alan Light Cavalry,cavalry,"byzantium, slave, turks"
+Jinetes,cavalry,"spain, portugal, slave"
+Mounted Crossbowmen,cavalry,"hre, denmark, norway, spain, portugal, milan, venice, papal_states, sicily, teutonic_order"
+Kazaks,cavalry,"novgorod, slave"
+Boyar Sons,cavalry,"russia, novgorod, slave"
+Dvor Cavalry,cavalry,"russia, novgorod"
+Cossack Cavalry,cavalry,"russia, novgorod"
+Byzantine Cavalry,cavalry,"byzantium, slave"
+Skythikon,cavalry,"byzantium, slave"
+Magyar Cavalry,cavalry,"hungary, slave"
+Hungarian Nobles,cavalry,hungary
+Vardariotai,cavalry,byzantium
+Lithuanian Cavalry,cavalry,"lithuania, slave"
+Polish Shooters,cavalry,"poland, slave"
+French Mounted Archers,cavalry,france
+Peasant Archers,infantry,"england, scotland, france, hre, denmark, norway, spain, portugal, milan, venice, papal_states, ireland, slave, teutonic_order"
+S Archer Militia,infantry,"byzantium, slave, cilicia, sicily, hungary"
+Longbowmen,infantry,"england, slave"
+Yeoman Archers,infantry,england
+Sherwood Archers,infantry,england
+Highland Archers,infantry,"scotland, slave"
+Noble Highland Archers,infantry,scotland
+Crossbowmen,infantry,"france, denmark, norway, hungary, poland, slave"
+Aventurier,infantry,france
+Pavise Crossbowmen,infantry,"hre, spain, portugal, papal_states, sicily, slave"
+Pavise Crossbow Militia,infantry,"venice, papal_states, sicily, hungary, slave"
+Genoese Crossbowmen,infantry,milan
+Genoese Crossbow Militia,infantry,milan
+Scots Guard,infantry,france
+Crossbow Militia,infantry,"france, hre, denmark, norway, spain, portugal, scotland, milan, venice, papal_states, poland, slave, teutonic_order"
+Sicilian Muslim Archers,infantry,"sicily, slave"
+Venetian Archers,infantry,venice
+EE Peasant Archers,infantry,"poland, russia, novgorod, slave, lithuania"
+Cossack Musketeers,infantry,"russia, novgorod"
+EE Crossbow Militia,infantry,"poland, russia, novgorod, slave"
+Arquebusiers,infantry,"england, france, hre, denmark, norway, spain, milan, venice, papal_states, sicily, poland, russia, novgorod, hungary, lithuania, byzantium"
+Musketeers,infantry,"spain, portugal, milan, venice, england, france, hre"
+Trebizond Archers,infantry,"byzantium, slave"
+Byzantine Guard Archers,infantry,byzantium
+Bosnian Archers,infantry,hungary
+Lithuanian Archers,infantry,"lithuania, slave"
+Hand Gunners,infantry,"hre, denmark, norway, spain, portugal, milan, venice, papal_states, sicily, poland, cilicia, teutonic_order"
+Portuguese Arquebusiers,infantry,portugal
+Norse Archers,infantry,"denmark, norway"
+Dismounted Longbowmen,infantry,england
+Dismounted Lithuanian Cavalry,infantry,lithuania
+Mercenary Pavise Crossbowmen,infantry,slave
+Mercenary Arquebusiers,infantry,slave
+Free Company Longbowmen,infantry,slave
+Mercenary Crossbowmen,infantry,slave
+Balkan Archers,infantry,slave
+Highlanders,infantry,"scotland, slave"
+Javelinmen,infantry,"spain, slave"
+Lusitanian Javelinmen,infantry,portugal
+Almughavars,infantry,"spain, portugal"
+Sword and Buckler Men,infantry,"spain, sicily"
+Swordsmen Militia,infantry,"spain, portugal"
+Woodsmen,infantry,"poland, russia, novgorod, slave"
+SE Town Militia,infantry,"byzantium, cilicia, slave"
+Slav Levies,infantry,"hungary, slave"
+Croat Axemen,infantry,"hungary, slave"
+Transilvanian Peasants,infantry,"hungary, slave"
+Viking Raiders,infantry,"denmark, norway, novgorod, slave"
+Catalans,infantry,slave
+Slav Mercenaries,infantry,"slave, poland"
+Pilgrims,infantry,slave
+Religious Fanatics,infantry,"slave, papal_states, france, hre, milan"
+Flagellants,infantry,slave
+Levy Spearmen,infantry,"england, slave"
+Highland Pikemen,infantry,scotland
+Sergeant Spearmen,infantry,"france, hre, milan, venice, papal_states, sicily, england, slave"
+Armored Sergeants,infantry,"france, hre, milan, venice, papal_states, sicily, ireland, slave"
+Town Militia,infantry,"england, scotland, france, hre, denmark, norway, spain, portugal, slave, ireland"
+Spear Militia,infantry,"england, scotland, france, hre, denmark, norway, spain, portugal, slave,  ireland"
+Scots Pike Militia,infantry,"scotland, slave"
+Heavy Pike Militia,infantry,scotland
+Tercio Pikemen,infantry,spain
+Pikemen,infantry,"france, england"
+Pike Militia,infantry,"france, hre, spain, portugal, milan, venice, papal_states, sicily"
+Aventuros,infantry,portugal
+EE Spear Militia,infantry,"poland, russia, novgorod, hungary, slave, lithuania"
+Byzantine Spearmen,infantry,"byzantium, slave"
+Pavise Spearmen,infantry,"cilicia, hungary"
+EE Spearmen,infantry,"poland, russia, novgorod"
+Italian Militia,infantry,"milan, venice, papal_states, sicily, slave"
+Italian Spear Militia,infantry,"milan, venice, papal_states, sicily, slave"
+Papal Guard,infantry,papal_states
+Landschneckt Pikemen,infantry,"slave, hre"
+Mercenary Spearmen,infantry,slave
+Crusader Sergeants,infantry,slave
+Noble Pikemen,infantry,scotland
+Armored Swordsmen,infantry,"england, slave"
+Billmen,infantry,england
+Heavy Billmen,infantry,england
+Highland Nobles,infantry,scotland
+Zweihander,infantry,hre
+Noble Swordsmen,infantry,scotland
+Forlorn Hope,infantry,hre
+Swordstaff Militia,infantry,"denmark, norway"
+Voulgier,infantry,france
+Halberd Militia,infantry,"hre, papal_states, sicily, poland, hungary, slave"
+Venetian Heavy Infantry,infantry,venice
+Berdiche Axemen,infantry,"russia, novgorod"
+Byzantine Infantry,infantry,byzantium
+Varangian Guard,infantry,byzantium
+Battlefield Assassins,infantry,hungary
+Norse Swordsmen,infantry,"denmark, norway, slave"
+Norse Axemen,infantry,denmark
+Obudshaer,infantry,denmark
+Dismounted Feudal Knights,infantry,"england, scotland, france, hre, denmark, norway, spain, portugal, milan, venice, papal_states, hungary"
+Dismounted English Knights,infantry,england
+Dismounted Chivalric Knights,infantry,"france, denmark, norway, spain"
+Dismounted Noble Knights,infantry,france
+Dismounted Imperial Knights,infantry,hre
+Dismounted Gothic Knights,infantry,hre
+Dismounted Huscarls,infantry,"denmark, norway"
+Dismounted Conquistadores,infantry,"spain, portugal"
+Dismounted Portuguese Knights,infantry,portugal
+Dismounted Italian MAA,infantry,"milan, venice, papal_states, sicily"
+Dismounted Broken Lances,infantry,"milan, venice, papal_states, sicily"
+Swiss Guard,infantry,"northern_european, poland, hungary, southern_european"
+Dismounted Norman Knights,infantry,sicily
+Dismounted Polish Knights,infantry,poland
+Dismounted Polish Nobles,infantry,poland
+Dismounted Druchima,infantry,"russia, novgorod"
+Dismounted Boyar Sons,infantry,"russia, novgorod"
+Dismounted Dvor,infantry,"russia, novgorod"
+Dismounted E Chivalric Knights,infantry,"hungary, lithuania"
+Dismounted Latinkon,infantry,byzantium
+Galloglaich,infantry,"ireland, scotland, slave"
+Free Company Men at Arms,infantry,slave
+Dismounted Frankish Knights,infantry,"cilicia, slave"
+Dismounted Mercenary Knights,infantry,slave
+Dismounted Mercenary German Knights,infantry,slave
+Turkish Horse Archers,cavalry,"turks, timurids, azumi"
+Turkomans,cavalry,"turks, timurids, slave, azumi, damascus"
+Sipahis,cavalry,"turks, azumi"
+Sipahi Lancers,cavalry,"turks, azumi"
+Quapukulu,cavalry,turks
+Desert Cavalry,cavalry,"egypt, moors, slave, tuareg"
+Bedouin Cavalry,cavalry,"slave, moors, egypt, tuareg, damascus, turks, azumi"
+Bedouin Camel Riders,cavalry,"damascus, egypt, slave, tuareg"
+Arab Cavalry,cavalry,"moors, egypt, damascus, slave, tuareg"
+Mamluk Archers,cavalry,"egypt, slave, tuareg"
+Mamluks,cavalry,"egypt, slave, tuareg"
+Royal Mamluks,cavalry,"egypt, tuareg"
+Granadine Jinetes,cavalry,"moors, slave"
+Granadine Lancers,cavalry,moors
+Christian Guard,cavalry,moors
+Granadine CB Cav,cavalry,moors
+Camel Gunners,cavalry,moors
+Tuareg Camel Spearmens,cavalry,"moors, slave"
+Elephants,cavalry,"mongols, byzantium, slave, india"
+Elephant Artillery,cavalry,"mongols, india"
+Kwarizmian Cavalry,cavalry,"azumi, slave, tuareg"
+ME Bodyguard,cavalry,"azumi, damascus, egypt, moors, tuareg, turks"
+Armenian Cavalry,cavalry,"slave, cilicia, england, scotland, ireland, france, hre, denmark, norway, spain, portugal, milan, venice, papal_states, sicily, hungary, poland"
+Armenian Heavy Cavalry,cavalry,cilicia
+Armenian Light Cavalry,cavalry,cilicia
+Turkopoles,cavalry,"slave, england, scotland, ireland, france, hre, denmark, norway, spain, portugal, milan, venice, papal_states, sicily, hungary, poland, jerusalem, antioch"
+Akinjis,cavalry,slave
+ME Peasant Archers,infantry,"azumi, damascus, egypt, mongols, slave, timurids, tuareg, turks"
+Turkish Archers,infantry,"turks, timurids, slave, azumi"
+Ottoman Infantry,infantry,turks
+Janissary Archers,infantry,turks
+Janissary Musketeers,infantry,turks
+Turkish Javelinmen,infantry,"turks, slave, azumi"
+Naffatun,infantry,"egypt, turks, mongols, timurids, damascus, azumi, tuareg"
+Desert Archers,infantry,"damascus, egypt, moors, slave, tuareg"
+Nubian Archers,infantry,"egypt, slave"
+ME Hand Gunners,infantry,"azumi, damascus, moors, timurids, turks"
+Sudanese Gunners,infantry,"egypt, moors"
+Sudanese Javelinmen,infantry,"moors, slave"
+ME Peasant Crossbowmen,infantry,"moors, slave"
+ME Crossbow Militia,infantry,"moors, tuareg"
+Armenian Archers,infantry,"slave, turks, cilicia"
+Kurdish Javelinmen,infantry,"egypt, damascus, tuareg, cilicia"
+Nubian Spearmen,infantry,"moors, egypt, slave"
+ME Town Militia,infantry,"azumi, mongols, moors, slave, timurids, turks"
+ME Spear Militia,infantry,"azumi, damascus, egypt, mongols, moors, slave, timurids, tuareg, turks"
+Berber Spearmen,infantry,moors
+Lamtuna Spearmen,infantry,moors
+ME Levy Spearmen,infantry,"mongols, timurids, azumi, cilicia, slave"
+Afghan Javelinmen,infantry,"azumi, turks, slave"
+Dismounted Arab Cavalry,infantry,"moors, egypt, damascus, tuareg"
+Dismounted Tuareg,infantry,"moors, slave"
+Ghazis,infantry,slave
+Mutatawwi'a,infantry,slave
+Janissary Heavy Inf,infantry,turks
+Saracen Militia,infantry,"egypt, damascus, turks, slave, tuareg"
+ME Halberd Militia,infantry,"cilicia, egypt, timurids, turks"
+Hashishim,infantry,"moors, egypt, damascus, turks, azumi, tuareg"
+Tabardariyya,infantry,"egypt, tuareg"
+Urban Militia,infantry,"moors, damascus"
+Dismounted Christian Guard,infantry,moors
+Dismounted Sipahi Lancers,infantry,turks
+Mongol Horse Archers,cavalry,mongols
+Mongol Light Lancers,cavalry,"mongols, timurids"
+Mongol Heavy Archers,cavalry,mongols
+Mongol Heavy Lancers,cavalry,mongols
+Khan's Guard,cavalry,"mongols, timurids"
+Mongol Foot Archers,infantry,"slave, mongols"
+Mongol Infantry,infantry,mongols
+Sabadar Militia,infantry,"timurids, mongols"
+Mongol Bodyguard,cavalry,"mongols, timurids"
+Dismounted Archers,infantry,mongols
+Dismounted Light Lancers,infantry,"mongols, timurids"
+Dismounted Heavy Archers,infantry,mongols
+Dismounted Heavy Lancers,infantry,mongols
+Aztec Spearmen,infantry,"aztecs, slave"
+Aztec Archers,infantry,"aztecs, slave"
+Aztec Spear Throwers,infantry,"aztecs, slave"
+Aztec Warriors,infantry,"aztecs, slave"
+Jaguar Warriors,infantry,"aztecs, slave, mayans, tarascans, tlaxcalans"
+Eagle Warriors,infantry,"aztecs, tarascans, tlaxcalans"
+Cuahchiqueh,infantry,"aztecs, tarascans, tlaxcalans"
+Coyote Priests,infantry,aztecs
+Arrow Warriors,infantry,"aztecs, tarascans, tlaxcalans"
+Tlaxcalan Mercenaries,infantry,"slave, aztecs, tlaxcalans"
+Native Mercenaries,infantry,slave
+Native Archers,infantry,"slave, aztecs"
+Native Warriors,infantry,slave
+Aztec Bodyguard,infantry,"aztecs, slave"
+NE Ballista,siege,"slave, cilicia, azumi, damascus, england, scotland, hre, france, denmark, norway, portugal, spain, venice, milan, sicily, papal_states, ireland, eastern_european, greek, turks, moors, egypt, mongols, timurids, lithuania, damascus, tuareg, jerusalem, antioch, teutonic_order, edessa, ismailites, dzungaria, georgia, trebizond, uyunids, wales"
+NE Catapult,siege,"slave, cilicia, azumi, england, scotland, hre, france, denmark, norway, portugal, spain, venice, milan, sicily, papal_states, ireland, eastern_european, greek, turks, moors, egypt, mongols, timurids, lithuania, damascus, tuareg, jerusalem, antioch, teutonic_order, edessa, ismailites, dzungaria, georgia, trebizond, uyunids, wales"
+NE Trebuchet,siege,"slave, cilicia, azumi, england, scotland, hre, france, denmark, norway, portugal, spain, venice, milan, sicily, papal_states, ireland, eastern_european, greek, turks, moors, egypt, mongols, timurids, lithuania, damascus, tuareg, jerusalem, antioch, teutonic_order, edessa, ismailites, dzungaria, georgia, trebizond, uyunids, wales"
+NE Bombard,siege,"slave, cilicia, azumi, england, scotland, hre, france, denmark, norway, portugal, spain, venice, milan, sicily, papal_states, ireland, mongols, timurids, turks, moors, egypt, greek, eastern_european, damascus, tuareg, jerusalem, antioch, teutonic_order, dzungaria, georgia, trebizond, uyunids, wales"
+AS Rocket Launcher,siege,"mongols, damascus, dzungaria"
+NE Grand Bombard,siege,"france, hre, spain, portugal, milan, russia, novgorod, turks, moors, egypt, timurids, damascus, azumi, mongols, tuareg, teutonic_order, dzungaria, uyunids"
+NE Mortar,siege,"england, scotland, venice, papal_states, sicily, ireland, wales"
+NE Ribault,siege,"slave, england, scotland, denmark, norway, spain, portugal, venice, milan, papal_states, sicily, ireland, byzantium, poland, hungary, damascus, wales"
+NE Culverin,siege,"england, scotland, france, spain, portugal, venice, milan, papal_states, ireland, wales"
+NE Cannon,siege,"slave, cilicia, azumi, hre, sicily, denmark, norway, turks, moors, egypt, timurids, lithuania, byzantium, poland, russia, novgorod, damascus, mongols, tuareg, hungary, teutonic_order, dzungaria, uyunids"
+NE Serpentine,siege,"france, hre, denmark, norway, poland, hungary, lithuania, teutonic_order"
+NE Basilisk,siege,"slave, france, hre, spain, portugal, russia, novgorod, hungary, teutonic_order"
+NE Monster Ribault,siege,"slave, milan, venice, damascus, byzantium"
+ME Monster Bombard,siege,"slave, turks, timurids"
+Carroccio Standard M,siege,milan
+Carroccio Standard V,siege,venice
+Hussites,infantry,"slave, hre"
+Great Cross,siege,"slave, england, scotland, ireland, france, hre, denmark, norway, spain, portugal, milan, venice, papal_states, sicily, hungary, poland"
+Bulgarian Brigands Mercs,infantry,slave
+Irish Kerns Mercs,infantry,"slave, england"
+Flemish Pikemen Mercs,infantry,"slave, france"
+Swiss Pikemen Mercs,infantry,"slave, france"
+Turkomans Mercs,cavalry,"slave, turks"
+Sudanese Tribesmen Mercs,infantry,"egypt, moors, slave"
+Dismounted Crusader Knights,infantry,slave
+Greek Firethrower,infantry,"byzantium, slave"
+Pronoia Infantry,infantry,byzantium
+Archontopoulai,cavalry,byzantium
+Alamanoi,infantry,"byzantium, slave"
+Byzantine Gunners,infantry,byzantium
+Sami Axemen,infantry,norway
+Gotland Footmen,infantry,norway
+Svenner,cavalry,"denmark, norway"
+Ghulams,cavalry,"egypt, damascus, slave, tuareg, azumi"
+Dismounted Ghulams,infantry,"egypt, damascus, slave, tuareg, azumi"
+Khassaki,cavalry,damascus
+Sibyan al Khass,cavalry,"egypt, tuareg"
+Al Haqa Infantry,infantry,egypt
+al Ashair,infantry,"egypt, damascus, tuareg"
+Khasseki,infantry,"egypt, damascus, azumi"
+Abid al Shira,infantry,egypt
+Mamluk Handgunners,infantry,"egypt, tuareg"
+Spanish Dragoons,cavalry,"spain, portugal"
+Ahdath,infantry,turks
+Hasham,cavalry,"turks, damascus"
+iqta'dar,cavalry,turks
+Dismounted Hasham,infantry,"turks, damascus"
+Kurdish Auxiliaries,infantry,"slave, turks, damascus"
+Turkish Crossbowmen,infantry,turks
+Dismounted Tartar Lancers,infantry,"lithuania, russia, slave"
+Tartar Lancers,cavalry,"lithuania, russia, slave"
+Calivermen Mercs,infantry,"slave, scotland, ireland"
+Mounted Calivermen,cavalry,"slave, scotland, ireland"
+Apachean Scouts,infantry,"slave, apachean"
+Dog Soldiers,infantry,"apachean, slave"
+Koitsenko,infantry,"slave, apachean"
+Onde's Men,infantry,"slave, apachean"
+Medicine Men,infantry,apachean
+Mounted Apache,cavalry,apachean
+Apachean Brave,infantry,"slave, apachean"
+Thunder Brave,infantry,apachean
+Mounted Thunder Brave,cavalry,apachean
+Chichimec Riders,cavalry,"apachean, chichimeca"
+War Chief,infantry,"apachean, slave"
+Horseboys,cavalry,ireland
+Hobiguir,cavalry,"ireland, slave"
+Ridire,cavalry,ireland
+Lords Retinue,cavalry,ireland
+Ulster Swordsmen,infantry,"ireland, slave"
+Muire,infantry,ireland
+Cliathairi,infantry,ireland
+Ceitherne,infantry,"ireland, slave"
+Ostmen,infantry,ireland
+Saighdeoir,infantry,"ireland, slave"
+Deisi Javelinmen,infantry,ireland
+Followers of Perkunas,infantry,lithuania
+Sudovian Tribesmen,infantry,"lithuania, slave"
+Estonian Rebels,infantry,"lithuania, slave"
+Samogitian Axemen,infantry,lithuania
+Giltines Chosen,infantry,lithuania
+Dismounted Szlachta,infantry,lithuania
+Dzukijan Horsemen,cavalry,lithuania
+Baltic Archers,infantry,lithuania
+Lettish Crossbowmen,infantry,lithuania
+Dievas Guard,cavalry,lithuania
+Szlachta,cavalry,lithuania
+L Chivalric Knights,cavalry,lithuania
+L Cavalry Militia,cavalry,"lithuania, cilicia"
+Berserker,infantry,norway
+Dismounted Mailed Knights,infantry,"england, scotland, france, hre, spain, portugal, milan, venice, papal_states, sicily, slave"
+Mercenary Vikings,infantry,"novgorod, russia, slave"
+Persian Heavy Archers,infantry,azumi
+Persian Spearmen,infantry,azumi
+Kwarizmian Guard,infantry,azumi
+Persian Horse Archers,cavalry,azumi
+Armenian Nobles,cavalry,cilicia
+Armenian Javelinmen,infantry,cilicia
+Dismounted Cuman Noble Cavalry,infantry,timurids
+Cuman Noble Cavalry,cavalry,timurids
+Cuman Horse Archers C,cavalry,"slave, timurids"
+Cuman Swordsmen,infantry,timurids
+Cuman Light Infantry,infantry,timurids
+Mamluk Infantry,infantry,tuareg
+Knights Hospitaller,cavalry,"england, scotland, france, denmark, norway, milan, venice, papal_states, sicily, poland, hungary, ireland, antioch"
+Marshall of the Hospitallers,cavalry,"england, scotland, ireland, france, denmark, norway, milan, venice, papal_states, sicily, poland, hungary, antioch"
+Hospitaller Sergeant,infantry,"england, scotland, ireland, france, denmark, norway, milan, venice, papal_states, sicily, hungary, poland, antioch"
+Hospitaller Crossbowmen,infantry,"england, scotland, ireland, france, denmark, norway, milan, venice, papal_states, sicily, hungary, poland, antioch"
+Hospitaller Gunner,infantry,"england, scotland, ireland, france, denmark, norway, milan, venice, papal_states, sicily, hungary, poland, antioch"
+Dismounted Hospitaller Knights,infantry,"denmark, england, france, hungary, ireland, milan, norway, papal_states, poland, scotland, sicily, venice"
+Hospitaller Guards,infantry,"england, scotland, france, denmark, norway, milan, venice, papal_states, sicily, poland, hungary, ireland"
+Knights Templar,cavalry,"england, scotland, france, denmark, norway, milan, venice, papal_states, sicily, poland, hungary, ireland, jerusalem"
+Templar Confrere Knights,cavalry,"england, scotland, france, denmark, norway, milan, venice, papal_states, sicily, poland, hungary, ireland, jerusalem"
+Marshall of the Templars,cavalry,"england, scotland, ireland, france, denmark, norway, milan, venice, papal_states, sicily, poland, hungary, jerusalem"
+Templar Sergeant,infantry,"england, scotland, ireland, france, denmark, norway, milan, venice, papal_states, sicily, hungary, poland, jerusalem"
+Templar Crossbowmen,infantry,"england, scotland, ireland, france, denmark, norway, milan, venice, papal_states, sicily, hungary, poland, jerusalem"
+Templar Gunners,infantry,"england, scotland, ireland, france, denmark, norway, milan, venice, papal_states, sicily, hungary, poland, jerusalem"
+Dismounted Templar Knights,infantry,"denmark, england, france, hungary, ireland, milan, norway, papal_states, poland, scotland, sicily, venice"
+Knights of Santiago,cavalry,"spain, portugal"
+Knights of Calatrava,cavalry,spain
+Marshall of St. James,cavalry,"spain, portugal"
+Santiago Sergeants,infantry,"spain, portugal"
+Santiago Archers,infantry,"spain, portugal"
+Trecenezago,infantry,"spain, portugal"
+Dismounted Knights of Santiago,infantry,"spain, portugal"
+Knights of Avis,infantry,portugal
+Knechten,cavalry,"hre, slave, teutonic_order"
+Christ Knights,cavalry,"slave, hre, teutonic_order"
+Teutonic Knights,cavalry,"hre, teutonic_order"
+Halbbruder,cavalry,"hre, teutonic_order"
+Ritterbruder,cavalry,"hre, teutonic_order"
+Teutonic Order Hochmeister,cavalry,"hre, teutonic_order"
+Order Spearmen,infantry,"hre, slave, teutonic_order"
+Burgher Pikemen,infantry,"slave, hre, teutonic_order"
+Order Militia,infantry,"hre, teutonic_order"
+Sword Brethren,infantry,"slave, hre, teutonic_order"
+Dismounted Halbbruder,infantry,"hre, teutonic_order"
+Dismounted Ritterbruder,infantry,"hre, teutonic_order"
+Merc Prussian Archers,infantry,"slave, hre"
+Livonian Auxiliaries,infantry,"slave, hre, teutonic_order"
+Clergymen,infantry,"hre, teutonic_order"
+Knights Lazarus,cavalry,"england, scotland, ireland, france, hre, denmark, norway, spain, portugal, milan, venice, papal_states, sicily, hungary, poland"
+Dismounted Knights Lazarus,infantry,"england, scotland, ireland, france, hre, denmark, norway, spain, portugal, milan, venice, papal_states, sicily, hungary, poland"
+Ordo Draconum,cavalry,"england, scotland, ireland, france, hre, denmark, norway, spain, portugal, milan, venice, papal_states, sicily, hungary, poland"
+Pisan and Geonese sailors,infantry,"slave, england, scotland, ireland, france, hre, denmark, norway, spain, portugal, milan, venice, papal_states, sicily, hungary, poland, jerusalem"
+Frankish Swordsmen,infantry,"slave, england, scotland, ireland, france, hre, denmark, norway, spain, portugal, milan, venice, papal_states, sicily, hungary, poland, cilicia, antioch"
+Frankish Axemen,infantry,"slave, england, scotland, ireland, france, hre, denmark, norway, spain, portugal, milan, venice, papal_states, sicily, hungary, poland, cilicia, jerusalem"
+Sodeer Archers,infantry,"slave, england, scotland, ireland, france, hre, denmark, norway, spain, portugal, milan, venice, papal_states, sicily, hungary, poland, jerusalem, antioch"
+Armenians of Celicia,infantry,"slave, england, scotland, ireland, france, hre, denmark, norway, spain, portugal, milan, venice, papal_states, sicily, hungary, poland, cilicia, antioch"
+Maronites of Lebanon,infantry,"slave, england, scotland, ireland, france, hre, denmark, norway, spain, portugal, milan, venice, papal_states, sicily, hungary, poland, jerusalem"
+Jerusalem Sergeant,infantry,"england, scotland, ireland, france, hre, denmark, norway, spain, portugal, milan, venice, papal_states, sicily, hungary, poland"
+Knights of Jerusalem,cavalry,"slave, england, scotland, ireland, france, hre, denmark, norway, spain, portugal, milan, venice, papal_states, sicily, hungary, poland, jerusalem"
+Constable of Jerusalem,cavalry,"slave, england, scotland, ireland, france, hre, denmark, norway, spain, portugal, milan, venice, papal_states, sicily, hungary, poland, jerusalem"
+Dismounted Knights Of Jerusalem,infantry,"slave, england, scotland, ireland, france, hre, denmark, norway, spain, portugal, milan, venice, papal_states, sicily, hungary, poland, jerusalem"
+Franciscans,infantry,"england, scotland, ireland, france, hre, denmark, norway, spain, portugal, milan, venice, papal_states, sicily, hungary, poland"
+Canons Regular Sepulcher,cavalry,"england, scotland, ireland, france, hre, denmark, norway, spain, portugal, milan, venice, papal_states, sicily, hungary, poland"
+Dismounted Canons Regular Sepulcher,infantry,"england, scotland, ireland, france, hre, denmark, norway, spain, portugal, milan, venice, papal_states, sicily, hungary, poland"
+Marshall of the Holy Sepulcher,infantry,"slave, england, scotland, ireland, france, hre, denmark, norway, spain, portugal, milan, venice, papal_states, sicily, hungary, poland"
+Tripolitan Squires,infantry,"slave, england, scotland, ireland, france, hre, denmark, norway, spain, portugal, milan, venice, papal_states, sicily, hungary, poland, jerusalem"
+Knights of Tripoli,cavalry,"slave, england, scotland, ireland, france, hre, denmark, norway, spain, portugal, milan, venice, papal_states, sicily, hungary, poland, jerusalem"
+Tripoli Gunners,infantry,"slave, england, scotland, ireland, france, hre, denmark, norway, spain, portugal, milan, venice, papal_states, sicily, hungary, poland"
+Constable of Tripoli,cavalry,"slave, england, scotland, ireland, france, hre, denmark, norway, spain, portugal, milan, venice, papal_states, sicily, hungary, poland"
+Antioch Militia,infantry,"slave, england, scotland, ireland, france, hre, denmark, norway, spain, portugal, milan, venice, papal_states, sicily, hungary, poland, antioch"
+Dismounted Knights of Antioch,infantry,"slave, england, scotland, ireland, france, hre, denmark, norway, spain, portugal, milan, venice, papal_states, sicily, hungary, poland, antioch"
+Constable of Antioch,infantry,"slave, england, scotland, ireland, france, hre, denmark, norway, spain, portugal, milan, venice, papal_states, sicily, hungary, poland"
+Knights of Antioch,cavalry,"slave, england, scotland, ireland, france, hre, denmark, norway, spain, portugal, milan, venice, papal_states, sicily, hungary, poland, antioch"
+Knights of Edessa,cavalry,"antioch, denmark, england, france, hre, hungary, ireland, milan, norway, papal_states, poland, portugal, scotland, sicily, slave, spain, venice"
+Edessan Squires,infantry,"antioch, denmark, england, france, hre, hungary, ireland, milan, norway, papal_states, poland, portugal, scotland, sicily, slave, spain, venice"
+Edessan Guard,infantry,"slave, england, scotland, ireland, france, hre, denmark, norway, spain, portugal, milan, venice, papal_states, sicily, hungary, poland, antioch"
+Constable of Edessa,cavalry,"slave, england, scotland, ireland, france, hre, denmark, norway, spain, portugal, milan, venice, papal_states, sicily, hungary, poland"
+Mounted Cuirassers,cavalry,"england, france"
+New World Cuirassers,infantry,"england, france"
+Silk Road Guards,infantry,"slave, eastern_european, spain, venice, sicily, milan, portugal, papal_states, northern_european, greek, middle_eastern"
+Patricians Company Men at Arms,infantry,"slave, eastern_european, southern_european, northern_european, greek, middle_eastern"
+Helwyr,infantry,"northern_european, southern_european, eastern_european, wales, slave"
+Rhyfelwyr,infantry,"northern_european, southern_european, eastern_european, wales, slave"
+Magnelwyr,infantry,"northern_european, southern_european, eastern_european, wales, slave"
+Saethwyr,infantry,"northern_european, southern_european, eastern_european, wales, slave"
+Welsh Militiamen,infantry,"northern_european, southern_european, eastern_european, wales, slave"
+Meirionnydd Spearmen,infantry,"northern_european, southern_european, eastern_european, wales, slave"
+Morgannwg Spearmen,infantry,"northern_european, southern_european, eastern_european, wales, slave"
+Teulu,cavalry,"northern_european, southern_european, eastern_european, wales, slave"
+Teulu Skirmishers,cavalry,"northern_european, southern_european, eastern_european, wales, slave"
+Mathrafal Horsemen,cavalry,"northern_european, southern_european, eastern_european, wales, slave"
+Gwent Raiders,infantry,"northern_european, southern_european, eastern_european, wales, slave"
+Welsh Skirmishers,infantry,"northern_european, southern_european, eastern_european, wales, slave"
+Mudjahideen,infantry,"slave, egypt, turks, damascus, tuareg, moors, azumi, mongols"
+Mudjahideen Cavalry,cavalry,"moors, egypt, damascus, slave, tuareg, turks, azumi, mongols"
+Fedayeen,infantry,"egypt, turks, damascus, azumi, tuareg, azumi, mongols, moors"
+Persian Mercenaries,infantry,"slave, tuareg"
+Syrian Auxiliaries,infantry,"slave, damascus"
+Armenian Infantry,infantry,"cilicia, egypt"
+Ayrudzi Guard,infantry,cilicia
+Baltic Sword Militia,infantry,poland
+Damascene Blades,infantry,damascus
+Athanatoi,cavalry,byzantium
+Scholae Palatinae,infantry,byzantium
+Latinkon Spearmen,infantry,byzantium
+Mamluk Spearmen,infantry,tuareg
+Mamluk Militia,infantry,tuareg
+Vizir Jerusalem,cavalry,"egypt, turks, damascus, tuareg, moors, azumi, mongols"
+Kaaba Guard,infantry,"egypt, turks, damascus, tuareg, moors, azumi, mongols"
+Georgian Knights,cavalry,"england, scotland, france, denmark, norway, milan, venice, papal_states, sicily, poland, hungary, ireland"
+Cossack Mounted Musketeers,cavalry,"russia, novgorod"
+Mounted Naffatun,cavalry,"damascus, mongols"
+Pikemen Mercs,infantry,slave
+Halberdiers,infantry,"slave, hre"
+roman arcani,infantry,byzantium
+Dromedari Cataphract,cavalry,moors
+Dismounted Royal Mamluks,infantry,"egypt, tuareg"
+Urban Gunners,infantry,damascus
+Supreme War Captain,infantry,mayans
+Temple Guard,infantry,mayans
+Priests Of Kukulcan,infantry,mayans
+Nacom Warriors,infantry,mayans
+Hornet Throwers,infantry,"mayans, slave"
+Mayan Javelinmen,infantry,mayans
+Batab Militia,infantry,mayans
+Mayan Archers,infantry,mayans
+Mayan Peasants,infantry,mayans
+Al holpop militia,infantry,mayans
+Holkans,infantry,mayans
+Chichimec War Leader,infantry,chichimeca
+Chichimec Scout,infantry,chichimeca
+Zacatecos Archers,infantry,chichimeca
+Guachichil Warriors,infantry,"chichimeca, slave"
+Chichimec Archers,infantry,chichimeca
+Chichimec Lancers,infantry,chichimeca
+Zacatecos Raiders,infantry,"chichimeca, slave"
+Chichimec Gunners,infantry,chichimeca
+Chichimec Shamen,infantry,chichimeca
+Tlaxcalan Archers,infantry,"slave, tlaxcalans"
+Priests of Quetzalcoatl,infantry,"tlaxcalans, tarascans"
+War Captain,infantry,"tarascans, tlaxcalans"
+Tlaxcalan Peasants,infantry,tlaxcalans
+Tlaxcalan Spearmen,infantry,tlaxcalans
+Tlaxcalan Spear Throwers,infantry,tlaxcalans
+Tlaxcalan Warriors,infantry,tlaxcalans
+Tarascan Peasants,infantry,tarascans
+Tarascan Spearmen,infantry,tarascans
+Tarascan Archers,infantry,tarascans
+Tarascan Spear Throwers,infantry,tarascans
+Tarascan Warriors,infantry,tarascans
+Richard the Lionheart,cavalry,jerusalem
+Syrian Militia,infantry,"jerusalem, antioch"
+Great Cross Jerusalem,siege,jerusalem
+Mangonel,siege,"antioch, jerusalem, teutonic_order"
+Seljuk Auxiliary,cavalry,antioch
+Canons of the Holy Sepulcher,infantry,antioch
+Great Cross Antioch,siege,antioch
+Philip King of France,cavalry,antioch
+Peasants,infantry,teutonic_order
+Prussian Archers,infantry,teutonic_order
+TO Bodyguard,cavalry,teutonic_order
+TO Late Bodyguard,cavalry,teutonic_order
+Adv Longbowmen,infantry,teutonic_order
+Adv English Knights,cavalry,teutonic_order
+Adv English Bodyguard,cavalry,teutonic_order
+Adv English Late Bodyguard,cavalry,teutonic_order
+Adv Dismounted English Knights,infantry,teutonic_order
+Adv Levy Spearmen,infantry,teutonic_order
+Adv Feudal Knights,cavalry,teutonic_order
+Adv Dismounted Feudal Knights,infantry,teutonic_order
+Adv Religious Fanatics,infantry,teutonic_order
+Adv French Generals Bodyguard,cavalry,teutonic_order
+Adv Dismounted French Archers,infantry,teutonic_order
+Adv French Mounted Archers,cavalry,teutonic_order
+Adv Chivalric Knights,cavalry,teutonic_order
+Adv Dismounted Chivalric Knights,infantry,teutonic_order
+"Anatolian Horse Archers		; Anatolian Horse Archers, average, local, horse archer",cavalry,turks
+"Tribal Archers		; Yaruki Horse Archers, superior, local, horse archer",cavalry,turks
+"Mounted Ghulam		; Ghulams, elite, late professional, charger",cavalry,"damascus, turks"
+"Igdish Spear Militia		; peasant militia, militia",infantry,turks
+"Igdish Archer Militia		; Igdish Archer Militia, peasant militia, militia",infantry,turks
+"Ghazi Spearmen		; average, early professional",infantry,turks
+"Ghulam Archers		; Ghulam Archers, elite, late professional",infantry,"damascus, turks"
+"Dismounted Tribal Archers		; Dismounted Yaruki Archers, superior, local",infantry,turks
+"Barqiyah Berber		; Barqiyah Berbers, average, local, charger",cavalry,egypt
+"Bedouin		; Bedouins, average, local, horse archer",cavalry,egypt
+"Young Guard		; Young Guard, superior, feudal, charger",cavalry,egypt
+"Ahdath Spear Militia		; peasant militia, militia",infantry,egypt
+"Ahdath Crossbow Militia		; Ahdath Crossbow Militia, militia, militia",infantry,egypt
+"Sudanese Archers		; Sudanese Archers, average, early professional",infantry,egypt
+"Armenian Bowmen Egypt		; Armenian Bowmen, superior, early professional",infantry,egypt
+"Sudanese Guard		; average, early professional",infantry,egypt
+"Jarwajaraya Spear Militia		 ; militia, militia",infantry,damascus
+"Jarwajaraya Crossbowmen		; Jarwajaraya Crossbowmen, militia, early professional/local",infantry,damascus
+"Dismounted Amir Sons		; superior, feudal",infantry,damascus
+"Amir Sons		; Amir Sons, feudal, superior, charger",cavalry,damascus
+"Sibyan Al Rikab		; exceptional, early professional",infantry,damascus
+"Iqta Spearmen		; superior, feudal",infantry,damascus
+"Ghulam Halberd		; elite, late professional",infantry,damascus
+"Iqta Archers		; Iqta Archers, superior, feudal",infantry,damascus
+"Cilician Borderer		; Cilician Borderer, average, early professional, charger",cavalry,cilicia
+"Nakharar		; Nakharar, exceptional, feudal, lancer",cavalry,cilicia
+"Armenian Archer Militia		; Armenian Archer Militia, peasant militia, levy",infantry,cilicia
+"Armenian Spear Militia		; peasant militia, levy",infantry,cilicia
+"Dismounted Nakharar		; exceptional, feudal",infantry,cilicia
+"Armenian Bowmen		; Constable's Bowmen, elite, early professional",infantry,cilicia
+"Azath Spearmen		; superior, militia",infantry,cilicia
+"Azath Swordmen		; superior, militia",infantry,cilicia
+"Azath Bowmen		; Azath Bowmen, superior, militia",infantry,cilicia
+Norman Bodyguard,cavalry,edessa
+"Men At Arms Mounted		; Men At Arms, superior, early professional, charger",cavalry,edessa
+"Mounted Feudal Men At Arms		; Feudal Men At Arms, average, early professional, charger",cavalry,edessa
+"Barons		; Barons, elite, feudal, lancer",cavalry,edessa
+Arrie Ban Archers,infantry,edessa
+"Feudal Crossbowmen		; Feudal Crossbowmen, average, early professional",infantry,edessa
+"Men At Arms Crossbowmen		; Crossbow Men At Arms, superior, early professional",infantry,edessa
+"Arrie Ban Spear Militia		; ArriÃ¨re Ban Spear Militia, peasant militia, levy",infantry,edessa
+"Feudal Infantry		 ; Feudal Infantry, average, early professional",infantry,edessa
+"Men At Arms Sword		; Sword Men At Arms, superior, early professional",infantry,edessa
+"Poulain Sword		; Poulain Swordsmen, average, early professional/militia",infantry,edessa
+"Men At Arms Guisarme		; Guisarme Men At Arms, superior, early professional",infantry,edessa
+"Men At Arms Spear		; Spear Men At Arms, superior, early professional",infantry,edessa
+"Feudal Spearmen		; Feudal Spearmen, average, early professional",infantry,edessa
+"Dismounted Knights of Edessa		; exceptional, feudal",infantry,edessa
+"Pisan Corsair		; Pisan Corsairs, superior, early professional",infantry,edessa
+"Venetian Marines		; superior, early professional",infantry,edessa
+"Hospitaller Sergeants		; average, early professional",infantry,edessa
+"Hospitaller Crossbow Sergeants		; average, early professional",infantry,edessa
+"Hospitaller Turkopoles Archers		; average, early professional",infantry,edessa
+"Hospitaller Turkopoles Spearmen		; average, early professional",infantry,edessa
+"Hospitaller Knights		; exceptional, order, lancer",cavalry,edessa
+"Templar Sergeants		; average, early professional",infantry,edessa
+"Templar Crossbow Sergeants		; average, early professional",infantry,edessa
+"Templar Turkopoles Spearmen		; average, early professional",infantry,edessa
+"Templar Turkopoles Archers		; average, early professional",infantry,edessa
+"Templar Knights		; exceptional, order, lancer",cavalry,edessa
+"Terminum Knights		; elite, feudal/order, lancer",cavalry,edessa
+"Teutonic Sergeants		; average, early professional",infantry,edessa
+"Teutonic Crossbow Sergeants		; average, early professional",infantry,edessa
+"Teutonic Turkopoles Archers		; average, early professional",infantry,edessa
+"Teutonic Turkopoles Spearmen		; average, early professional",infantry,edessa
+"Dismounted Teutonic Knights		; exceptional, order",infantry,edessa
+"Half Brothers		; elite, order, lancer",cavalry,edessa
+"Lazarus Knights		; elite, order, lancer",cavalry,edessa
+"Knights of the Holy Sepulchre		; exceptional, order",infantry,edessa
+"Lasiq Archers		; Lasiq Archers, militia, order",infantry,ismailites
+"Fidai Archers		; Fidai Archers, elite, order",infantry,ismailites
+"Tribal Militia		; peasant militia, local",infantry,ismailites
+"Lasiq Spearmen		; militia, order",infantry,ismailites
+"Fidai Swordsmen		; elite, order",infantry,ismailites
+"Fidai Spearmen		; elite, order",infantry,ismailites
+"Rafiqs		; exceptional, order",infantry,ismailites
+"Fidaiyyun		; superior, order",infantry,ismailites
+"Dai Bodyguard		; exceptional, order",infantry,ismailites
+bayala,infantry,manchuria
+bqzd_Archers,infantry,manchuria
+generallvyingzhongjiajun,cavalry,manchuria
+generalmanzuxiangbai,cavalry,manchuria
+generalmanzuzhenghong,cavalry,manchuria
+generalmanzuzhenghuang,cavalry,manchuria
+generalmanzuzhenglan,cavalry,manchuria
+Lvying_archer,infantry,manchuria
+Lvying_infantry,infantry,manchuria
+Lvying_qibing,cavalry,manchuria
+Lvying_spearmen,infantry,manchuria
+lvyingjingruidao,infantry,manchuria
+lvyingjingruigong,infantry,manchuria
+lvyingjingruihuoqi,infantry,manchuria
+lvyingjingruiqiang,infantry,manchuria
+lvyingjingruiqibing,cavalry,manchuria
+lvyingzhongjiajun,cavalry,manchuria
+manbubing,infantry,manchuria
+manbusheshou,infantry,manchuria
+manqingzhenghongqinwei,infantry,manchuria
+manzhouqinqi,cavalry,manchuria
+manzubatulu,infantry,manchuria
+manzujingrui,infantry,manchuria
+manzujingruiqigong,cavalry,manchuria
+manzuxiangbai,cavalry,manchuria
+manzuxianghong,infantry,manchuria
+manzuxianghuang,infantry,manchuria
+manzuxianglan,infantry,manchuria
+manzuyonggong,infantry,manchuria
+manzuyongqiang,infantry,manchuria
+manzuyongshi,cavalry,manchuria
+manzuyongshigong,cavalry,manchuria
+manzuzhengbaiqi,infantry,manchuria
+manzuzhenghong,cavalry,manchuria
+manzuzhenghuang,cavalry,manchuria
+manzuzhenglan,cavalry,manchuria
+menghuying,infantry,manchuria
+Qing_bambard,siege,manchuria
+Qing_cannon,siege,manchuria
+Qing_jiangjunpao,siege,manchuria
+qingbaoyi,infantry,manchuria
+Qshenjiying,infantry,manchuria
+yuqianshiwei,infantry,manchuria
+mingbubing,infantry,ming
+mingchang,infantry,ming
+mingchangQ,cavalry,ming
+minggong,infantry,ming
+mingweisuoG,infantry,ming
+mingweiqingqibing,cavalry,ming
+xinmingweisuodao,infantry,ming
+huoqiangweisuo,infantry,ming
+beifangweisuo,infantry,ming
+beifangweisuogong,infantry,ming
+beifangweisuoqiang,infantry,ming
+beifangweisuoqinqibing,cavalry,ming
+nanfangweisuo,infantry,ming
+nanfangweisuo_dao,infantry,ming
+nanfangweisuo_gong,infantry,ming
+nanfangweisuoqinqibing,cavalry,ming
+liaodongweisuo,infantry,ming
+liaodongweisuogong,infantry,ming
+liaodongweisuoqiang,infantry,ming
+liaodongweisuoqibing,cavalry,ming
+guanningbubing,infantry,ming
+guanningtieqi,cavalry,ming
+bianjunhuoqi,infantry,ming
+bianjunzhengshuzhongqibing,cavalry,ming
+ming_bianjunsheshou,cavalry,ming
+ming_bj_heavy_cavalry,cavalry,ming
+jinyiwei,infantry,ming
+mingjinwuwei,infantry,ming
+mingyulinjun,infantry,ming
+mdianqian,infantry,ming
+ming_yonglijingrui,infantry,ming
+damingtierenjundaodun,infantry,ming
+shiweiqinjun,infantry,ming
+generaljinyiwei,infantry,ming
+Ming_hongyipao,siege,"korea, ming"
+Ming_gongrongpao,siege,"korea, ming"
+Ming_hudun,siege,ming
+ming_rocketer,siege,"korea, ming"
+shenjiyinghuochong,infantry,ming
+shenjiyingsanyan,infantry,ming
+shenjiyingxunlei,infantry,ming
+Capital_elite_infantry,infantry,ming
+chaoxiantieqi,cavalry,korea
+korea_arquebusiers_infantry,infantry,korea
+korea_bow_cavalvy,cavalry,korea
+korea_bow_infantry,infantry,korea
+Korea_halberder,infantry,korea
+korea_heavy_cavalvy,cavalry,korea
+korea_jinjun_bow_infantry,infantry,korea
+korea_jinjun_cav,cavalry,korea
+korea_jinjun_sword_infantry,infantry,korea
+korea_sword_infantry,infantry,korea
+Korea_swordman,infantry,korea
+Korea_yijun_bow,infantry,korea
+Korea_yijun_pikemen,infantry,korea
+Le_Archers,infantry,vietnam
+Le_Palace_Guard,infantry,vietnam
+Le_Spearman,infantry,vietnam
+Le_Swordman,infantry,vietnam
+lichaozhongjia,infantry,vietnam
+lizububing,infantry,vietnam
+lizubuqiang,infantry,vietnam
+lizuqinqi,cavalry,vietnam
+lizuruibu,infantry,vietnam
+lizuruiqi,cavalry,vietnam
+viet_elephant,cavalry,vietnam
+viet_guard_cav,cavalry,vietnam
+viet_milita_spear,infantry,vietnam
+viet_milita_xbow,infantry,vietnam
+viet_peasant,infantry,vietnam
+viet_regular_arq,infantry,vietnam
+lizubugong,infantry,vietnam
+lizuruigong,infantry,vietnam
+tusidaobing,infantry,vietnam
+tusigong,infantry,vietnam
+tusitengpai,infantry,vietnam
+miaozutusigong,infantry,vietnam
+burma_elephant,cavalry,burma
+miandianchanggong,infantry,burma
+miandiandao,infantry,burma
+miandiangongqibing,cavalry,burma
+miandianqibing,cavalry,burma
+miandianruigong,infantry,burma
+miandianwang,infantry,burma
+Mon_skirmisher,infantry,burma
+Myanmar_Archers,infantry,burma
+Myanmar_musketeers,infantry,burma
+Myanmar_Peasant,infantry,burma
+Myanmar_Peasant_Swordman,infantry,burma
+Myanmar_Spearman,infantry,burma
+Myanmar_Swordman,infantry,burma
+Guyong_Mon_skirmisher,infantry,burma
+burma_guard_cav,cavalry,burma
+tusidaoke,infantry,burma
+tusiqinqi,cavalry,burma
+Khitai_Noblemen,cavalry,dzungaria
+Khitan_Heavy_Archers,infantry,dzungaria
+Khitan_Heavy_QiArchers,cavalry,dzungaria
+Nomadic_archers,infantry,dzungaria
+Nomadic_gongqi,cavalry,dzungaria
+Nomadic_sword,infantry,dzungaria
+Uyghur_Spearmen,infantry,dzungaria
+Uyghur_Sword,infantry,dzungaria
+Uyghur_zhongSword,infantry,dzungaria
+Warlord,cavalry,dzungaria
+Warlordweidui,cavalry,dzungaria
+dayuanbubing,infantry,mongols
+dayuanchangqiang,infantry,mongols
+dayuangobing,infantry,mongols
+Kheshig,cavalry,mongols
+mon_torhaguti_inf,infantry,dzungaria
+ere light ha,cavalry,trebizond
+ere jav cav,cavalry,trebizond
+ere light lancer,cavalry,trebizond
+ere medium lancer,cavalry,trebizond
+ere kavalaroi,cavalry,trebizond
+ere proniarioi,cavalry,trebizond
+ere kataphractoi,cavalry,trebizond
+ere archer,infantry,trebizond
+ere jav,infantry,trebizond
+ere heavy jav,infantry,trebizond
+ere light spearmen,infantry,trebizond
+ere pikemen,infantry,trebizond
+ere medium spearmen,infantry,trebizond
+ere elite spearmen,infantry,trebizond
+ere elite varangian axemen,infantry,trebizond
+high king's guard,cavalry,georgia
+georgian heavy horse archers,cavalry,georgia
+georgian medium lancers,cavalry,georgia
+georgian medium swordsmen cavalry,cavalry,georgia
+georgian heavy lancers,cavalry,georgia
+georgian light archer,infantry,georgia
+georgian heavy archer,infantry,georgia
+georgian light spearmen,infantry,georgia
+georgian heavy spearmen,infantry,georgia
+georgian mandaturi,infantry,georgia
+georgian medium spearmen,infantry,georgia
+georgian dismounted heavy lancers,infantry,georgia
+Cuman Horse Archers,cavalry,georgia
+kypchak medium horse archer,cavalry,georgia
+kypchak medium lancers,cavalry,georgia
+armenian light axemen,infantry,georgia
+armenian light spearmen,infantry,georgia
+armenian medium archers,infantry,georgia
+armenian javcav,cavalry,georgia
+uyunid bodyguard,cavalry,uyunids
+oman medium archers,infantry,uyunids
+oman swordsmen,infantry,uyunids
+oman aceh spearmen,infantry,uyunids
+levy me archers,infantry,uyunids
+levy me axemen,infantry,uyunids
+levy me spearmen,infantry,uyunids
+ghulam medium cavalry,cavalry,azumi
+ghulam medium ha,cavalry,azumi
+persian lancers,cavalry,uyunids
+persian swordsmen,infantry,uyunids
+ayyubid ajnad cavalry,cavalry,uyunids
+ayyubid ajnad spearmen,infantry,uyunids
+ayyubid askari axemen,infantry,uyunids
+ayyubid askari cavalry,cavalry,uyunids
+ayyubid askari infantry,infantry,uyunids
+ayyubid qara archer,infantry,uyunids
+abbasid abna infantry,infantry,tuareg
+abbasid caliphs guard,cavalry,tuareg
+abbasid dismounted caliphs guard,infantry,tuareg
+abbasid faris archer,infantry,tuareg
+abbasid faris axemen,infantry,tuareg
+abbasid faris lancers,cavalry,tuareg
+abbasid mounted faris archer,cavalry,tuareg
+abbasid nubian archers,infantry,tuareg
+beglik archers,infantry,azumi
+beglik sipahi,cavalry,azumi
+ghulam jihad mounted,cavalry,azumi
+turkoman heavy macemen,infantry,azumi
+turkoman light archer cavalry regular bow,cavalry,azumi
+turkoman medium swordsmen,infantry,azumi
+turks sipahi horse archers,cavalry,azumi
+turks sipahi lancers,cavalry,azumi
+Armored_Sergeantsj,infantry,japan
+ashigaru archer,infantry,japan
+Ashigu Bombard,siege,japan
+Ashigura Arquebusiers,infantry,japan
+ashu naginata,infantry,japan
+Dismounted_Feudal_Knightsj,infantry,japan
+gong_cavalry,cavalry,japan
+gong_wushi,infantry,japan
+Japan Cannon,siege,japan
+Mailed_Knightsj,cavalry,japan
+Naginata,infantry,japan
+No Dachi,infantry,japan
+peidaowushidui,infantry,japan
+Ronin,infantry,japan
+Samurai,infantry,japan
+Samurai Archers,infantry,japan
+Samurai Bodyguard,cavalry,japan
+Samurai Cavalry,cavalry,japan
+Samurai Horse Archers,cavalry,japan
+samurai_arqu,infantry,japan
+Sohei,infantry,japan
+Sohei Arqu,infantry,japan
+sohei archer,infantry,japan
+sohei katana,infantry,japan
+Sohei yari,infantry,japan
+Yari Ashigura,infantry,japan
+Yari Cavalry,cavalry,japan
+Yari Samurai,infantry,japan
+Afghan Javelinmen Mercs,infantry,india
+clevy in light spearmen,infantry,india
+Elephant Rocketeer,cavalry,india
+Indian Cavalry,cavalry,india
+Indian Elephants Archers,cavalry,india
+Indian Elephants Javlins,cavalry,india
+Indian Tribesmen,infantry,india
+Indian Tribesmen Archers,infantry,india
+ME Ballista,siege,"india, mali"
+ME Bombard,siege,india
+ME Cannon,siege,india
+ME Catapult,siege,"india, mali"
+ME Late Bodyguard,cavalry,"india, mali"
+ME Peasants,infantry,"india, mali"
+ME Trebuchet,siege,india
+rajput elite swordsmen,infantry,india
+rajput medium axemen,infantry,india
+Cannibals,infantry,mali
+Chevaliers Foulbe Pied,infantry,mali
+Chevaliers Zarma,cavalry,mali
+Guerrier Bambara,infantry,mali
+Noble Mali,cavalry,mali
+Noble Mali Pied,infantry,mali
+Vougier Paysan Mali,infantry,mali
+African Levy Spearmen,infantry,zimbabwe
+African Crossbowmen,infantry,zimbabwe
+Mutapan Musketeers,infantry,zimbabwe
+Warrior Brotherhood,infantry,zimbabwe
+Zimbabwe Archers,infantry,zimbabwe
+Zimbabwe Bodyguard,infantry,zimbabwe
+Zimbabwe Javlinmen,infantry,zimbabwe
+Zimbabwe Levy Spearmen,infantry,zimbabwe
+Zimbabwe Nobles,infantry,zimbabwe
+Zimbabwe Spearmen,infantry,zimbabwe
+Zimbabwe Tribesmen,infantry,zimbabwe
+Italian Colonial Halberdiers,infantry,"genoa, naples, savoy"
+Italian Colonial Crossbowmen,infantry,"genoa, naples, savoy"
+Italian Colonial Spear Militia,infantry,"genoa, naples, savoy"
+Italian Colonial Bodyguard,cavalry,"genoa, naples, savoy"
+Neapolitan Condottiere Pikemen,infantry,naples
+Dismounted Neapolitan Gendarmes,infantry,naples
+Neapolitan Norman Guard,infantry,naples
+Neapolitan Hand Gunners,infantry,naples
+Neapolitan Bill Militia,infantry,naples
+Neapolitan Heavy Pikemen,infantry,naples
+Mounted Knights of Saint John,cavalry,naples
+Dismounted Knights of Saint John,infantry,naples
+Neapolitan Bombard,siege,naples
+Neapolitan Mortar,siege,naples
+Neapolitan Ribault,siege,naples
+Neapolitan Tercio Pikemen,infantry,naples
+Neapolitan Arquebusiers,infantry,naples
+Neapolitan Cavalry Militia,cavalry,naples
+Neapolitan Mounted Arquebusiers,cavalry,naples
+Neapolitan Heavy Pavise Crossbowmen,infantry,naples
+Neapolitan Pavise Militia,infantry,naples
+Neapolitan Pike Militia,infantry,naples
+Neapolitan Sword and Buckler Men,infantry,naples
+Neapolitan Romagnol Infantry,infantry,naples
+Neapolitan Dragoons,cavalry,naples
+Neapolitan Heavy Infantry,infantry,naples
+Neapolitan Gendarmes,cavalry,naples
+Genoese Matchlock Guard,infantry,genoa
+Genoese Broken Lances,cavalry,genoa
+Dalmatian Archers,infantry,genoa
+Genoese Halberd Militia,infantry,genoa
+Genoese Spear Militia,infantry,genoa
+Genoese Cavalry Militia,cavalry,genoa
+Genoese Carroccio,siege,genoa
+Ligurian Crossbowmen,infantry,genoa
+Genoese Marines,infantry,genoa
+Genoese Monster Ribault,siege,genoa
+Genoese Musketeers,infantry,genoa
+Genoese Field Crossbowmen,infantry,genoa
+Genoese Heavy Archers,infantry,genoa
+Genoese Pavise Crossbowmen,infantry,genoa
+Genoese Colonial Levy,infantry,genoa
+Genoese Landsknecht Pikemen,infantry,genoa
+Genoese Swordsmen,infantry,genoa
+Genoese Shield Bearers,infantry,genoa
+Genoese Stradiots,cavalry,genoa
+Genoese Tercio Pikemen,infantry,genoa
+Genoese Serpentine,siege,genoa
+Genoese German Guard,infantry,genoa
+Dismounted Savoyard Knights,infantry,savoy
+Piedmont Heavy Infantry,infantry,savoy
+Savoyard Ducal Cavalry,cavalry,savoy
+Ferrarese Arquebusiers,infantry,savoy
+Savoyard Halberd Militia,infantry,savoy
+Savoyard Condottieri,cavalry,savoy
+Savoyard Noble Cavalry,cavalry,savoy
+Savoyard Basilisk,siege,savoy
+Savoyard Cannon,siege,savoy
+Savoyard Culverin,siege,savoy
+Savoyard Mounted Crossbowmen,cavalry,savoy
+Savoyard Pike Militia,infantry,savoy
+Paleologi Guard,infantry,savoy
+Savoyard Pavise Crossbowmen,infantry,savoy
+Savoyard Guard,infantry,savoy
+Savoyard Spear Militia,infantry,savoy
+Provisionati Infantry,infantry,savoy
+Ferrarese Knights,cavalry,savoy
+Savoyard Arquebusiers,infantry,savoy
+Savoyard Dismounted Broken Lances,infantry,savoy
+Savoyard Halberdiers,infantry,savoy
+Savoyard Swiss Guard,infantry,savoy
+RSTB_Alamanoi,infantry,trebizond
+RSTB_Alan_Light_Cavalry,cavalry,georgia
+RSTB_Archontopoulai,cavalry,trebizond
+RSTB_Athanatoi,cavalry,trebizond
+RSTB_Bedouin_Camel_Riders,cavalry,uyunids
+RSTB_Berber_Spearmen,infantry,mali
+RSTB_Cuman_Horse_Archers_C,cavalry,dzungaria
+RSTB_Cuman_Light_Infantry,infantry,dzungaria
+RSTB_Cuman_Noble_Cavalry,cavalry,dzungaria
+RSTB_Cuman_Swordsmen,infantry,dzungaria
+RSTB_Desert_Archers,infantry,mali
+RSTB_Desert_Cavalry,cavalry,"mali, uyunids"
+RSTB_Dismounted_Hospitaller_Knights,infantry,edessa
+RSTB_Dismounted_Templar_Knights,infantry,edessa
+RSTB_Dismounted_Tuareg,infantry,mali
+RSTB_Edessan_Squires,infantry,edessa
+RSTB_Greek_Firethrower,infantry,trebizond
+RSTB_Knights_of_Edessa,cavalry,edessa
+RSTB_Kwarizmian_Cavalry,cavalry,india
+RSTB_ME_Bodyguard,cavalry,"india, ismailites, mali"
+RSTB_ME_Halberd_Militia,infantry,india
+RSTB_ME_Hand_Gunners,infantry,"india, mali"
+RSTB_ME_Peasant_Archers,infantry,india
+RSTB_ME_Spear_Militia,infantry,"india, mali"
+RSTB_ME_Town_Militia,infantry,"india, mali"
+RSTB_Mongol_Horse_Archers,cavalry,dzungaria
+RSTB_Mongol_Light_Lancers,cavalry,dzungaria
+RSTB_Pavise_Spearmen,infantry,edessa
+RSTB_Peasants,infantry,edessa
+RSTB_Persian_Spearmen,infantry,uyunids
+RSTB_Pronoia_Infantry,infantry,trebizond
+RSTB_Sudanese_Gunners,infantry,mali
+RSTB_Sudanese_Javelinmen,infantry,mali
+RSTB_Sudanese_Tribesmen_Mercs,infantry,mali
+RSTB_Teutonic_Knights,cavalry,edessa
+RSTB_Tuareg_Camel_Spearmens,cavalry,mali
+RSTB_ghulam_medium_cavalry,cavalry,uyunids
+RSTB_ghulam_medium_ha,cavalry,uyunids
